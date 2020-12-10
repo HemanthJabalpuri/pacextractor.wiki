@@ -1,0 +1,25 @@
+Welcome to the pacextractor wiki!  
+
+## What is Spreadtrum/UniSoc?
+https://en.m.wikipedia.org/wiki/Unisoc
+
+
+## What is .pac file?
+.pac is the format of Spreadtrum firmware files, that are used to flash in **SPD Research Download Tool, SPD Upgrade Download Tool, SPD Factory Download Tool**.
+
+
+## How to repack modifications to .pac file?
+We can also extract the .pac firmware using this guide.  
+https://forum.hovatek.com/thread-6236.html
+
+
+If you want flash only some partitions like TWRP, magisk_patched_boot.img then you can use this guide, if you have stock rom .pac file.  
+https://forum.hovatek.com/thread-28774.html
+
+
+If you want to redistribute the edited or modified partition within a .pac file, then you can build or re-pack that using below guide.  
+https://forum.hovatek.com/thread-1232.html
+
+
+**A full detailed videos done by Hovatek for Spreatrum are at:**  
+https://www.youtube.com/playlist?list=PLr_0hlHNXjuXu16Q6857dnt61zMKCBIEk
