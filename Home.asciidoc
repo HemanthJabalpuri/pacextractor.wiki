@@ -5,7 +5,7 @@ https://en.m.wikipedia.org/wiki/Unisoc
 
 
 ## What is .pac file?
-.pac is the format of Spreadtrum firmware files, that are used to flash in **SPD Research Download Tool, SPD Upgrade Download Tool, SPD Factory Download Tool**.
+PAC file(.pac) is the format of Spreadtrum firmware files, that are used to flash in **SPD Research Download Tool, SPD Upgrade Download Tool, SPD Factory Download Tool**.
 
 
 ## How to repack modifications to .pac file?
